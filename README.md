@@ -7,9 +7,11 @@ en este repositorio de indicara de manera breve como se despliega la pagina WAZE
 -Woocomerce:
 
 
-**PASOS A SEGUIR**
+#**PASOS A SEGUIR**
 
-**agregar usuario IAM para el acceso a lightsail de los otros integrantes del equipo**
+______________________________________________________________________________________________________________________________________________________
+
+##**agregar usuario IAM para el acceso a lightsail de los otros integrantes del equipo**
 
 1.Estando en el panel de IAM nos vamos a politicas y le damos a crear nueva politica <img width="1908" height="900" alt="Captura de pantalla_20261222_104647" src="https://github.com/user-attachments/assets/23318446-7b62-4e54-8eee-f373d68d91e4" />
 2.le damos a JSON pegamos el contenido del archivo IAM_POLICY.json y le damos a siguiente<img width="1914" height="910" alt="Captura de pantalla_20261222_104949" src="https://github.com/user-attachments/assets/4373f472-11a5-490e-9d81-04145631c8ee" />
@@ -23,14 +25,15 @@ en este repositorio de indicara de manera breve como se despliega la pagina WAZE
 
 
 
+______________________________________________________________________________________________________________________________________________________
+
+
+##**-despliegue del servicio principal(Wordpress)**
 
 
 
 
 
-
-
-**-despliegue del servicio principal(Wordpress)**
 
 1. Se crea una instancia de Amazon LightSail con el blueprint de Wordpress se utilizo la zona horaria eu-north-1a y plataforma linuxapp el resto por defecto. <img width="1920" height="1080" alt="Captura de pantalla_20261218_124932" src="https://github.com/user-attachments/assets/b12b155a-aa64-4a22-8d6a-15c1949c0ede" />
 2. Una vez creada si no estas ya en la pagina de la instancia hay que dirigirse las instancias de lightsail y allí nos meteremos en la instancia de wordpres que hemos creado como se indica en la imagen. <img width="1920" height="927" alt="Captura de pantalla_20261221_094743" src="https://github.com/user-attachments/assets/e94de4e5-f689-498c-873a-7a38357bdec2" />
