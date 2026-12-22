@@ -2,8 +2,11 @@
 en este repositorio de indicara de manera breve como se despliega la pagina WAZEN, en este caso no se adjuntara mucho codigo ya que se ha hecho con herramientas ya codificadas aunque se aran las respectivas referencias 
 
 **Referencias:**
+
 -Wordpress: https://es.wordpress.org/
+
 -Amazon Web Services:
+
 -Woocomerce:
 
 
