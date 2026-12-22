@@ -5,9 +5,11 @@ en este repositorio de indicara de manera breve como se despliega la pagina WAZE
 
 -Wordpress: https://es.wordpress.org/
 
--Amazon Web Services:
+-Amazon Web Services: https://aws.amazon.com/es/
 
--Woocomerce:
+-Woocommerce: https://woocommerce.com/es/
+
+-Botiga: https://wordpress.org/themes/botiga/
 
 
 #**PASOS A SEGUIR**
