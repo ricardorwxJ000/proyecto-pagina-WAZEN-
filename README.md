@@ -9,6 +9,27 @@ en este repositorio de indicara de manera breve como se despliega la pagina WAZE
 
 **PASOS A SEGUIR**
 
+**agregar usuario IAM para el acceso a lightsail de los otros integrantes del equipo**
+
+1.Estando en el panel de IAM nos vamos a politicas y le damos a crear nueva politica <img width="1908" height="900" alt="Captura de pantalla_20261222_104647" src="https://github.com/user-attachments/assets/23318446-7b62-4e54-8eee-f373d68d91e4" />
+2.le damos a JSON pegamos el contenido del archivo IAM_POLICY.json y le damos a siguiente<img width="1914" height="910" alt="Captura de pantalla_20261222_104949" src="https://github.com/user-attachments/assets/4373f472-11a5-490e-9d81-04145631c8ee" />
+3.Escribimos Nombre y descripcion y le damos a crear politica <img width="1920" height="1080" alt="Captura de pantalla_20261222_105232" src="https://github.com/user-attachments/assets/6ba3b6b8-fd33-4b38-949f-438452883908" />
+4. Nos vamos a Usuarios de IAM y le damos a crear persona<img width="1920" height="912" alt="Captura de pantalla_20261222_103258" src="https://github.com/user-attachments/assets/6797e667-a6f4-4783-a9ef-86a1093dd1d5" />
+5. ponemos el nombre de usuario que se quiera asignar y le damos a siguiente <img width="1920" height="919" alt="Captura de pantalla_20261222_103718" src="https://github.com/user-attachments/assets/bdd1bc0f-27ee-4647-a0c9-43885e08d974" />
+6.marcamos la opcion "Adjuntar Politicar Directamente", buscamos la politica hasta que la veamos, la marcamos, le damos a siguiente y luego en Crear persona <img width="1915" height="896" alt="Captura de pantalla_20261222_105613" src="https://github.com/user-attachments/assets/aab809cd-143e-4ad1-a69c-1fac7dfeec03" /><img width="1920" height="904" alt="Captura de pantalla_20261222_105844" src="https://github.com/user-attachments/assets/0cac94b4-4aa6-4a38-b7db-82d13797327e" />
+7.vamos a usuarios de IAM le damos al usuario creado <img width="1920" height="903" alt="Captura de pantalla_20261222_110520" src="https://github.com/user-attachments/assets/f9928436-957a-40f4-8c3b-2664ac05164c" />
+8. Vamos a Credenciales de seguridad y le damos a generar credenciales entonces se generaran unas credenciales para el primer inicio de nuestro compañero esto solo le permitira acceder a lighsail <img width="1920" height="1080" alt="Captura de pantalla_20261222_110634" src="https://github.com/user-attachments/assets/6c35ef86-99fe-4d4b-b42e-6ffae490aff6" /><img width="1919" height="928" alt="Captura de pantalla_20261222_112027" src="https://github.com/user-attachments/assets/79d0ebc7-dc94-40b2-9f06-987797ea6d16" />
+9. una vez obtenidas las credenciales nuestro compañero devera poder iniciar sesion normalmente como usuario de IAM para acceder a lightsail 
+
+
+
+
+
+
+
+
+
+
 **-despliegue del servicio principal(Wordpress)**
 
 1. Se crea una instancia de Amazon LightSail con el blueprint de Wordpress se utilizo la zona horaria eu-north-1a y plataforma linuxapp el resto por defecto. <img width="1920" height="1080" alt="Captura de pantalla_20261218_124932" src="https://github.com/user-attachments/assets/b12b155a-aa64-4a22-8d6a-15c1949c0ede" />
